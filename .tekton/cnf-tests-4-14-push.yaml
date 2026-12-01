@@ -261,7 +261,7 @@ spec:
         - name: name
           value: buildah-remote-oci-ta
         - name: bundle
-          value: quay.io/konflux-ci/tekton-catalog/task-buildah-remote-oci-ta:0.16.0@sha256:d6e1cf3cdb193ebf6ee7794dbf55d8deaa54e3bdff7aee1e0dfd8a676017ff34
+          value: quay.io/konflux-ci/tekton-catalog/task-buildah-remote-oci-ta:0.16.1@sha256:b626f811d361396b9cb3a85b357a93324bb074bc06a07fadec40d819465adf1c
         - name: kind
           value: task
         resolver: bundles
