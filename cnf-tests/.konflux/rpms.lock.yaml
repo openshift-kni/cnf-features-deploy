@@ -151,13 +151,13 @@ arches:
     name: jansson
     evr: 2.14-1.el9
     sourcerpm: jansson-2.14-1.el9.src.rpm
-  - url: https://cdn.redhat.com/content/dist/rhel9/9.9/aarch64/baseos/os/Packages/k/kernel-tools-libs-5.14.0-741.28.1.el9_9.aarch64.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel9/9.9/aarch64/baseos/os/Packages/k/kernel-tools-libs-5.14.0-741.29.1.el9_9.aarch64.rpm
     repoid: rhel-9-for-aarch64-baseos-rpms
-    size: 917337
-    checksum: sha256:489d2490407abeacc1cc39c1f32b0382e56b6c86f8eabae42603f8107c039c88
+    size: 929493
+    checksum: sha256:fe16b10d12e8ff34bec2f9441732f7c4bc21fa1db9e70cc21834f88efd9c1896
     name: kernel-tools-libs
-    evr: 5.14.0-741.28.1.el9_9
-    sourcerpm: kernel-5.14.0-741.28.1.el9_9.src.rpm
+    evr: 5.14.0-741.29.1.el9_9
+    sourcerpm: kernel-5.14.0-741.29.1.el9_9.src.rpm
   - url: https://cdn.redhat.com/content/dist/rhel9/9.9/aarch64/baseos/os/Packages/k/kmod-28-11.el9.aarch64.rpm
     repoid: rhel-9-for-aarch64-baseos-rpms
     size: 125869
@@ -547,13 +547,13 @@ arches:
     name: jansson
     evr: 2.14-1.el9
     sourcerpm: jansson-2.14-1.el9.src.rpm
-  - url: https://cdn.redhat.com/content/dist/rhel9/9.9/x86_64/baseos/os/Packages/k/kernel-tools-libs-5.14.0-741.28.1.el9_9.x86_64.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel9/9.9/x86_64/baseos/os/Packages/k/kernel-tools-libs-5.14.0-741.29.1.el9_9.x86_64.rpm
     repoid: rhel-9-for-x86_64-baseos-rpms
-    size: 917777
-    checksum: sha256:0c406237bf956e03ac968759778b0b25bae9506762f6f21fd3f801b3f036ad9c
+    size: 929933
+    checksum: sha256:792d4ecc776464f8ded222bd5da079a4f07699bc0e633f800e4c2d6567cc7162
     name: kernel-tools-libs
-    evr: 5.14.0-741.28.1.el9_9
-    sourcerpm: kernel-5.14.0-741.28.1.el9_9.src.rpm
+    evr: 5.14.0-741.29.1.el9_9
+    sourcerpm: kernel-5.14.0-741.29.1.el9_9.src.rpm
   - url: https://cdn.redhat.com/content/dist/rhel9/9.9/x86_64/baseos/os/Packages/k/kmod-28-11.el9.x86_64.rpm
     repoid: rhel-9-for-x86_64-baseos-rpms
     size: 127775
