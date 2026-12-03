@@ -403,13 +403,13 @@ arches:
     name: pam
     evr: 1.3.1-40.el8_10
     sourcerpm: pam-1.3.1-40.el8_10.src.rpm
-  - url: https://cdn.redhat.com/content/dist/rhel8/8.10/x86_64/baseos/os/Packages/p/platform-python-3.6.8-80.el8_10.x86_64.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel8/8.10/x86_64/baseos/os/Packages/p/platform-python-3.6.8-82.el8_10.x86_64.rpm
     repoid: rhel-8-for-x86_64-baseos-rpms
-    size: 90792
-    checksum: sha256:de7d49acada82e1af89a29ad2673ce06eabf088c04fe606d2ef7226386390abc
+    size: 91108
+    checksum: sha256:b340641e8d8bebbb1716e531386bed559e9db7f9c55bb4b7fbc983d7274c66bb
     name: platform-python
-    evr: 3.6.8-80.el8_10
-    sourcerpm: python3-3.6.8-80.el8_10.src.rpm
+    evr: 3.6.8-82.el8_10
+    sourcerpm: python3-3.6.8-82.el8_10.src.rpm
   - url: https://cdn.redhat.com/content/dist/rhel8/8.10/x86_64/baseos/os/Packages/p/platform-python-pip-9.0.3-24.el8.noarch.rpm
     repoid: rhel-8-for-x86_64-baseos-rpms
     size: 1633024
@@ -438,13 +438,13 @@ arches:
     name: psmisc
     evr: 23.1-5.el8
     sourcerpm: psmisc-23.1-5.el8.src.rpm
-  - url: https://cdn.redhat.com/content/dist/rhel8/8.10/x86_64/baseos/os/Packages/p/python3-libs-3.6.8-80.el8_10.x86_64.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel8/8.10/x86_64/baseos/os/Packages/p/python3-libs-3.6.8-82.el8_10.x86_64.rpm
     repoid: rhel-8-for-x86_64-baseos-rpms
-    size: 8257356
-    checksum: sha256:0ce4fab4bdb40e5e1ff6d0b75baff1109b65889e95e947094c3dc9d21b390c01
+    size: 8260100
+    checksum: sha256:2760da54426ffd672592b499945a608cc36b7e356d7e3771a1aef359e1672e09
     name: python3-libs
-    evr: 3.6.8-80.el8_10
-    sourcerpm: python3-3.6.8-80.el8_10.src.rpm
+    evr: 3.6.8-82.el8_10
+    sourcerpm: python3-3.6.8-82.el8_10.src.rpm
   - url: https://cdn.redhat.com/content/dist/rhel8/8.10/x86_64/baseos/os/Packages/p/python3-pip-wheel-9.0.3-24.el8.noarch.rpm
     repoid: rhel-8-for-x86_64-baseos-rpms
     size: 886996
@@ -503,7 +503,7 @@ arches:
     sourcerpm: util-linux-2.32.1-50.el8_10.src.rpm
   source: []
   module_metadata:
-  - url: https://cdn.redhat.com/content/dist/rhel8/8.10/x86_64/appstream/os/repodata/452c32f1b2f85c896fcc595463ab4a5d65b5aa89e87c1e53f6749f76dce263ee-modules.yaml.gz
+  - url: https://cdn.redhat.com/content/dist/rhel8/8.10/x86_64/appstream/os/repodata/ca69e6c212117842896d622308213c8f78aaad1fe521edff2e0283d5a7bc8f8e-modules.yaml.gz
     repoid: rhel-8-for-x86_64-appstream-rpms
-    size: 899405
-    checksum: sha256:452c32f1b2f85c896fcc595463ab4a5d65b5aa89e87c1e53f6749f76dce263ee
+    size: 903243
+    checksum: sha256:ca69e6c212117842896d622308213c8f78aaad1fe521edff2e0283d5a7bc8f8e
