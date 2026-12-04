@@ -1,10 +1,10 @@
-FROM quay.io/fedora/fedora:37-x86_64
+FROM registry.ci.openshift.org/ocp/builder:rhel-8-golang-1.19-openshift-4.12
 
 ENV GOPATH /go
 ENV GOBIN /go/bin
 ENV GOCACHE /go/.cache
 ENV GOVERSION=1.19
-ENV PATH=$PATH:/root/.gimme/versions/go"$GOVERSION".linux.amd64/bin:$GOBIN
+ENV PATH=$PATH:$GOBIN
 ARG GO_PACKAGE_PATH=github.com/openshift-kni/cnf-features-deploy
 
 # rpms required for building and running test suites
@@ -21,12 +21,15 @@ RUN dnf -y install \
     diffutils \
     && dnf clean all
 
+# The RHEL Go builder image sets GOFLAGS=-mod=vendor, which is incompatible
+# with the module queries performed by `go install <pkg>@<version>` below
+# (cannot query module due to -mod=vendor). Clear it so the versioned tool
+# installs work; the Fedora base image did not set GOFLAGS either.
+ENV GOFLAGS=
+
 RUN mkdir ~/bin && \
-    # install Go using gimme
-    curl -sL -o /usr/local/bin/gimme https://raw.githubusercontent.com/travis-ci/gimme/master/gimme && \
-    chmod +x /usr/local/bin/gimme && \
-    eval "$(gimme $GOVERSION)" && \
-    cat $GIMME_ENV >> $HOME/.bashrc && \
+    # Print go version provided by the RHEL Go builder image
+    go version && \
     # get required golang tools and OC client
     go install github.com/onsi/ginkgo/ginkgo@v1.16.5 && \
     go install github.com/onsi/gomega/...@v1.17.0 && \
