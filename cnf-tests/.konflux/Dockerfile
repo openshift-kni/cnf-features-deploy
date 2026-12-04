@@ -1,4 +1,4 @@
-FROM registry.redhat.io/openshift4/ose-cli-rhel9:v4.21 AS oc
+FROM registry.redhat.io/openshift4/ose-cli-rhel9:v4.22.0 AS oc
 
 FROM registry.redhat.io/openshift/golang-builder:golang-builder-v1.26-rhel9@sha256:78bd08b0aa5520dec6f388f5d17c5da6e44ee9b8f826aebc8f3264738e9532e2 AS builder-stresser
 ENV PKG_NAME=github.com/openshift-kni/cnf-features-deploy
