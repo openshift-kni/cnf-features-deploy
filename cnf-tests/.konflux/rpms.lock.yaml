@@ -4,13 +4,13 @@ lockfileVendor: redhat
 arches:
 - arch: x86_64
   packages:
-  - url: https://cdn.redhat.com/content/dist/rhel8/8.10/x86_64/appstream/os/Packages/i/iperf3-3.5-12.el8_10.1.x86_64.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel8/8.10/x86_64/appstream/os/Packages/i/iperf3-3.5-13.el8_10.x86_64.rpm
     repoid: rhel-8-for-x86_64-appstream-rpms
-    size: 104448
-    checksum: sha256:c346b8ac897e2b897f2b837afe56ad38bc1ae9065b772527c4f2220a2136fe81
+    size: 104500
+    checksum: sha256:bb751486dc975128939e5f2360238050655fb5f22df8e7d5945bc684defc5094
     name: iperf3
-    evr: 3.5-12.el8_10.1
-    sourcerpm: iperf3-3.5-12.el8_10.1.src.rpm
+    evr: 3.5-13.el8_10
+    sourcerpm: iperf3-3.5-13.el8_10.src.rpm
   - url: https://cdn.redhat.com/content/dist/rhel8/8.10/x86_64/appstream/os/Packages/l/libxkbcommon-0.9.1-1.el8.x86_64.rpm
     repoid: rhel-8-for-x86_64-appstream-rpms
     size: 118548
@@ -503,7 +503,7 @@ arches:
     sourcerpm: util-linux-2.32.1-50.el8_10.src.rpm
   source: []
   module_metadata:
-  - url: https://cdn.redhat.com/content/dist/rhel8/8.10/x86_64/appstream/os/repodata/231aa5f6b73633fb2c6decd129f893f371eb77dec1099dafac92d2e26233defe-modules.yaml.gz
+  - url: https://cdn.redhat.com/content/dist/rhel8/8.10/x86_64/appstream/os/repodata/9a625af0c3bad48ea8044c00281a0bf2725bff379d3bb7b46a0561c91533b5f5-modules.yaml.gz
     repoid: rhel-8-for-x86_64-appstream-rpms
-    size: 902709
-    checksum: sha256:231aa5f6b73633fb2c6decd129f893f371eb77dec1099dafac92d2e26233defe
+    size: 908206
+    checksum: sha256:9a625af0c3bad48ea8044c00281a0bf2725bff379d3bb7b46a0561c91533b5f5
