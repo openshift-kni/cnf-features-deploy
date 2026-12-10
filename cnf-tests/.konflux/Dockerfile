@@ -1,7 +1,7 @@
 # the most updated rhel8-based cli image is 4.15
 FROM registry.redhat.io/openshift4/ose-cli:v4.15 AS oc
 
-FROM registry.redhat.io/openshift/golang-builder:golang-builder-v1.22-rhel8@sha256:eb752864d3088472b43ea7e8eeeb8d68437791c937821a9d4bdb87d05b8060f1 AS builder-stresser
+FROM registry.redhat.io/openshift/golang-builder:golang-builder-v1.22-rhel8@sha256:d84d172f7b4078c1668b941e0d71ee280a82136ddbdf27e3bc94b34cb3390ad4 AS builder-stresser
 ENV PKG_NAME=github.com/openshift-kni/cnf-features-deploy
 ENV PKG_PATH=/go/src/$PKG_NAME
 ENV TESTER_PATH=$PKG_PATH/cnf-tests/pod-utils/stresser
@@ -10,7 +10,7 @@ COPY . $PKG_PATH/
 WORKDIR $TESTER_PATH
 RUN go build -mod=vendor -o /stresser
 
-FROM registry.redhat.io/openshift/golang-builder:golang-builder-v1.22-rhel8@sha256:eb752864d3088472b43ea7e8eeeb8d68437791c937821a9d4bdb87d05b8060f1 AS builder-sctptester
+FROM registry.redhat.io/openshift/golang-builder:golang-builder-v1.22-rhel8@sha256:d84d172f7b4078c1668b941e0d71ee280a82136ddbdf27e3bc94b34cb3390ad4 AS builder-sctptester
 ENV PKG_NAME=github.com/openshift-kni/cnf-features-deploy
 ENV PKG_PATH=/go/src/$PKG_NAME
 ENV TESTER_PATH=$PKG_PATH/cnf-tests/pod-utils/sctptester
@@ -19,7 +19,7 @@ COPY . $PKG_PATH/
 WORKDIR $TESTER_PATH
 RUN go build -mod=vendor -o /sctptest
 
-FROM registry.redhat.io/openshift/golang-builder:golang-builder-v1.22-rhel8@sha256:eb752864d3088472b43ea7e8eeeb8d68437791c937821a9d4bdb87d05b8060f1 AS builder-latency-test-runners
+FROM registry.redhat.io/openshift/golang-builder:golang-builder-v1.22-rhel8@sha256:d84d172f7b4078c1668b941e0d71ee280a82136ddbdf27e3bc94b34cb3390ad4 AS builder-latency-test-runners
 ENV PKG_NAME=github.com/openshift-kni/cnf-features-deploy
 ENV PKG_PATH=/go/src/$PKG_NAME
 ENV TESTER_PATH=$PKG_PATH/cnf-tests/pod-utils
@@ -30,7 +30,7 @@ RUN go build -mod=vendor -o /oslat-runner oslat-runner/main.go && \
     go build -mod=vendor -o /cyclictest-runner cyclictest-runner/main.go && \
     go build -mod=vendor -o /hwlatdetect-runner hwlatdetect-runner/main.go
 
-FROM registry.redhat.io/openshift/golang-builder:golang-builder-v1.22-rhel8@sha256:eb752864d3088472b43ea7e8eeeb8d68437791c937821a9d4bdb87d05b8060f1 AS gobuilder
+FROM registry.redhat.io/openshift/golang-builder:golang-builder-v1.22-rhel8@sha256:d84d172f7b4078c1668b941e0d71ee280a82136ddbdf27e3bc94b34cb3390ad4 AS gobuilder
 WORKDIR /app
 COPY . .
 RUN make test-bin
