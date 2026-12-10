@@ -144,13 +144,13 @@ arches:
     name: iputils
     evr: 20210202-15.el9_7
     sourcerpm: iputils-20210202-15.el9_7.src.rpm
-  - url: https://cdn.redhat.com/content/dist/rhel9/9.9/aarch64/baseos/os/Packages/k/kernel-tools-libs-5.14.0-741.32.1.el9_9.aarch64.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel9/9.9/aarch64/baseos/os/Packages/k/kernel-tools-libs-5.14.0-741.33.1.el9_9.aarch64.rpm
     repoid: rhel-9-for-aarch64-baseos-rpms
-    size: 942641
-    checksum: sha256:f61dd041a31ef0854c633fef94e9110238e2440259d3a906f479a9023a9c7ef3
+    size: 946165
+    checksum: sha256:f0a3f73855a77e683cebf220b1d25345e73bbd5c20b7e3113d54e63888d54fee
     name: kernel-tools-libs
-    evr: 5.14.0-741.32.1.el9_9
-    sourcerpm: kernel-5.14.0-741.32.1.el9_9.src.rpm
+    evr: 5.14.0-741.33.1.el9_9
+    sourcerpm: kernel-5.14.0-741.33.1.el9_9.src.rpm
   - url: https://cdn.redhat.com/content/dist/rhel9/9.9/aarch64/baseos/os/Packages/k/kmod-28-11.el9.aarch64.rpm
     repoid: rhel-9-for-aarch64-baseos-rpms
     size: 125869
@@ -526,13 +526,13 @@ arches:
     name: iputils
     evr: 20210202-15.el9_7
     sourcerpm: iputils-20210202-15.el9_7.src.rpm
-  - url: https://cdn.redhat.com/content/dist/rhel9/9.9/x86_64/baseos/os/Packages/k/kernel-tools-libs-5.14.0-741.32.1.el9_9.x86_64.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel9/9.9/x86_64/baseos/os/Packages/k/kernel-tools-libs-5.14.0-741.33.1.el9_9.x86_64.rpm
     repoid: rhel-9-for-x86_64-baseos-rpms
-    size: 943081
-    checksum: sha256:e04821e016647387861ea8f17b3374e40c3b1123ca1bb90cc0a2cf3c63f2788d
+    size: 946601
+    checksum: sha256:e796abc0c77a1f33aab3e92b485356be1b4d5c36c49f4dd8f4784d5c37f62004
     name: kernel-tools-libs
-    evr: 5.14.0-741.32.1.el9_9
-    sourcerpm: kernel-5.14.0-741.32.1.el9_9.src.rpm
+    evr: 5.14.0-741.33.1.el9_9
+    sourcerpm: kernel-5.14.0-741.33.1.el9_9.src.rpm
   - url: https://cdn.redhat.com/content/dist/rhel9/9.9/x86_64/baseos/os/Packages/k/kmod-28-11.el9.x86_64.rpm
     repoid: rhel-9-for-x86_64-baseos-rpms
     size: 127775
