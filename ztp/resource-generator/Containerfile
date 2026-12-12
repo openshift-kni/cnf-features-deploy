@@ -1,5 +1,5 @@
 # Builder
-FROM registry.redhat.io/openshift/golang-builder:golang-builder-v1.20-rhel8@sha256:0c31a1de2fd0c26edabed490d8b42deb83df5dc4bebf8409901611641014f79a as builder
+FROM registry.redhat.io/openshift/golang-builder:golang-builder-v1.20-rhel8@sha256:7064cf1a47c4b81a1667f4b8e460e53c5f67e0c742cc663592c22fc4ca069169 as builder
 #
 ARG IMAGE_REF
 USER root
