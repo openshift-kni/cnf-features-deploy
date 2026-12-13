@@ -473,20 +473,20 @@ arches:
     name: shadow-utils
     evr: 2:4.6-23.el8_10
     sourcerpm: shadow-utils-4.6-23.el8_10.src.rpm
-  - url: https://cdn.redhat.com/content/dist/rhel8/8.10/x86_64/baseos/os/Packages/s/systemd-239-82.el8_10.20.x86_64.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel8/8.10/x86_64/baseos/os/Packages/s/systemd-239-82.el8_10.21.x86_64.rpm
     repoid: rhel-8-for-x86_64-baseos-rpms
-    size: 3833232
-    checksum: sha256:79e1dee857e4161c3fcbe0e9462b2dd33a08520794850a0a87e2dfb0d991f6d7
+    size: 3828596
+    checksum: sha256:f69e5c74ca4727c01b7446d2e988ddb3e2f70e4f92f88347438f094137a4d21b
     name: systemd
-    evr: 239-82.el8_10.20
-    sourcerpm: systemd-239-82.el8_10.20.src.rpm
-  - url: https://cdn.redhat.com/content/dist/rhel8/8.10/x86_64/baseos/os/Packages/s/systemd-pam-239-82.el8_10.20.x86_64.rpm
+    evr: 239-82.el8_10.21
+    sourcerpm: systemd-239-82.el8_10.21.src.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel8/8.10/x86_64/baseos/os/Packages/s/systemd-pam-239-82.el8_10.21.x86_64.rpm
     repoid: rhel-8-for-x86_64-baseos-rpms
-    size: 531252
-    checksum: sha256:ef928f8f4cf5adde4b984656c579b3c26ea32fdc28ed9e3a74e661d921ab6b23
+    size: 531204
+    checksum: sha256:74e99d338290f40f047428a86581f0b482517f4089cd0f4c5dda113fbaac8415
     name: systemd-pam
-    evr: 239-82.el8_10.20
-    sourcerpm: systemd-239-82.el8_10.20.src.rpm
+    evr: 239-82.el8_10.21
+    sourcerpm: systemd-239-82.el8_10.21.src.rpm
   - url: https://cdn.redhat.com/content/dist/rhel8/8.10/x86_64/baseos/os/Packages/t/tmux-2.7-4.el8_10.x86_64.rpm
     repoid: rhel-8-for-x86_64-baseos-rpms
     size: 322904
@@ -503,7 +503,7 @@ arches:
     sourcerpm: util-linux-2.32.1-50.el8_10.src.rpm
   source: []
   module_metadata:
-  - url: https://cdn.redhat.com/content/dist/rhel8/8.10/x86_64/appstream/os/repodata/9a625af0c3bad48ea8044c00281a0bf2725bff379d3bb7b46a0561c91533b5f5-modules.yaml.gz
+  - url: https://cdn.redhat.com/content/dist/rhel8/8.10/x86_64/appstream/os/repodata/4f1f338171e496281639a79b7ee24b6efd7ccbd6945e3126b14e20cd529a8f8c-modules.yaml.gz
     repoid: rhel-8-for-x86_64-appstream-rpms
-    size: 908206
-    checksum: sha256:9a625af0c3bad48ea8044c00281a0bf2725bff379d3bb7b46a0561c91533b5f5
+    size: 908372
+    checksum: sha256:4f1f338171e496281639a79b7ee24b6efd7ccbd6945e3126b14e20cd529a8f8c
