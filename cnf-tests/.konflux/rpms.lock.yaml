@@ -95,41 +95,41 @@ arches:
     name: cryptsetup-libs
     evr: 2.3.7-7.el8
     sourcerpm: cryptsetup-2.3.7-7.el8.src.rpm
-  - url: https://cdn.redhat.com/content/dist/rhel8/8.10/x86_64/baseos/os/Packages/d/dbus-1.12.8-28.el8_10.x86_64.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel8/8.10/x86_64/baseos/os/Packages/d/dbus-1.12.8-29.el8_10.x86_64.rpm
     repoid: rhel-8-for-x86_64-baseos-rpms
-    size: 42404
-    checksum: sha256:4392e1428cbc3e3010fe738248b4093bec358a323c35e6eecd5d1562ca8ccdfe
+    size: 42568
+    checksum: sha256:0c6a04427e2094a777600592499b7cf1b6522c1dc0ec27b6b14238c35e1f5620
     name: dbus
-    evr: 1:1.12.8-28.el8_10
-    sourcerpm: dbus-1.12.8-28.el8_10.src.rpm
-  - url: https://cdn.redhat.com/content/dist/rhel8/8.10/x86_64/baseos/os/Packages/d/dbus-common-1.12.8-28.el8_10.noarch.rpm
+    evr: 1:1.12.8-29.el8_10
+    sourcerpm: dbus-1.12.8-29.el8_10.src.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel8/8.10/x86_64/baseos/os/Packages/d/dbus-common-1.12.8-29.el8_10.noarch.rpm
     repoid: rhel-8-for-x86_64-baseos-rpms
-    size: 47220
-    checksum: sha256:90508ad48bd7c328dee494b68502949978ead779bd64ed651767bf7289561c6f
+    size: 47388
+    checksum: sha256:4717aa5b001edfb4b3448191bd38abec5793030bf2a4c0c6f5ee33c3e1fb78d6
     name: dbus-common
-    evr: 1:1.12.8-28.el8_10
-    sourcerpm: dbus-1.12.8-28.el8_10.src.rpm
-  - url: https://cdn.redhat.com/content/dist/rhel8/8.10/x86_64/baseos/os/Packages/d/dbus-daemon-1.12.8-28.el8_10.x86_64.rpm
+    evr: 1:1.12.8-29.el8_10
+    sourcerpm: dbus-1.12.8-29.el8_10.src.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel8/8.10/x86_64/baseos/os/Packages/d/dbus-daemon-1.12.8-29.el8_10.x86_64.rpm
     repoid: rhel-8-for-x86_64-baseos-rpms
-    size: 246356
-    checksum: sha256:f8e68f332ca68265b5ae4c5944204ce1531ff8ff1fd1437d141c9406f84c596b
+    size: 245956
+    checksum: sha256:939e68d044865be477709ac903c124b84536bf3f4eff6ac94ac25d0cfd4166a2
     name: dbus-daemon
-    evr: 1:1.12.8-28.el8_10
-    sourcerpm: dbus-1.12.8-28.el8_10.src.rpm
-  - url: https://cdn.redhat.com/content/dist/rhel8/8.10/x86_64/baseos/os/Packages/d/dbus-libs-1.12.8-28.el8_10.x86_64.rpm
+    evr: 1:1.12.8-29.el8_10
+    sourcerpm: dbus-1.12.8-29.el8_10.src.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel8/8.10/x86_64/baseos/os/Packages/d/dbus-libs-1.12.8-29.el8_10.x86_64.rpm
     repoid: rhel-8-for-x86_64-baseos-rpms
-    size: 188656
-    checksum: sha256:84a41f8df24062c769628681fcb8eb38569559e1ebd80e4bf28dcfa60fa9933d
+    size: 188600
+    checksum: sha256:84b4f9a4414eb4406790e80e22482624b272b77ee6f571090d475579b42169d8
     name: dbus-libs
-    evr: 1:1.12.8-28.el8_10
-    sourcerpm: dbus-1.12.8-28.el8_10.src.rpm
-  - url: https://cdn.redhat.com/content/dist/rhel8/8.10/x86_64/baseos/os/Packages/d/dbus-tools-1.12.8-28.el8_10.x86_64.rpm
+    evr: 1:1.12.8-29.el8_10
+    sourcerpm: dbus-1.12.8-29.el8_10.src.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel8/8.10/x86_64/baseos/os/Packages/d/dbus-tools-1.12.8-29.el8_10.x86_64.rpm
     repoid: rhel-8-for-x86_64-baseos-rpms
-    size: 87692
-    checksum: sha256:be3444c27aa60d18484ecace18081713846403d89f26f00b919cd0e28ac60e3f
+    size: 87468
+    checksum: sha256:c74e831e03d66c600bd7b1e779bb242b25bcf44c9e02d4cc9bfc7b8f87f90a5b
     name: dbus-tools
-    evr: 1:1.12.8-28.el8_10
-    sourcerpm: dbus-1.12.8-28.el8_10.src.rpm
+    evr: 1:1.12.8-29.el8_10
+    sourcerpm: dbus-1.12.8-29.el8_10.src.rpm
   - url: https://cdn.redhat.com/content/dist/rhel8/8.10/x86_64/baseos/os/Packages/d/device-mapper-1.02.181-15.el8_10.3.x86_64.rpm
     repoid: rhel-8-for-x86_64-baseos-rpms
     size: 387384
@@ -179,13 +179,13 @@ arches:
     name: ethtool
     evr: 2:5.13-2.el8
     sourcerpm: ethtool-5.13-2.el8.src.rpm
-  - url: https://cdn.redhat.com/content/dist/rhel8/8.10/x86_64/baseos/os/Packages/e/expat-2.5.0-10.el8_10.x86_64.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel8/8.10/x86_64/baseos/os/Packages/e/expat-2.5.0-12.el8_10.x86_64.rpm
     repoid: rhel-8-for-x86_64-baseos-rpms
-    size: 138932
-    checksum: sha256:47cb7010f7df9feaf5325d1e60ebff5a0f2fd5badf49565c0aa1097289513996
+    size: 139364
+    checksum: sha256:7ff2ddaeca4d2a26e6f0d9020a55149ffeeb54e58945b82233a07230ee675601
     name: expat
-    evr: 2.5.0-10.el8_10
-    sourcerpm: expat-2.5.0-10.el8_10.src.rpm
+    evr: 2.5.0-12.el8_10
+    sourcerpm: expat-2.5.0-12.el8_10.src.rpm
   - url: https://cdn.redhat.com/content/dist/rhel8/8.10/x86_64/baseos/os/Packages/f/findutils-4.6.0-24.el8_10.x86_64.rpm
     repoid: rhel-8-for-x86_64-baseos-rpms
     size: 538912
@@ -503,7 +503,7 @@ arches:
     sourcerpm: util-linux-2.32.1-50.el8_10.src.rpm
   source: []
   module_metadata:
-  - url: https://cdn.redhat.com/content/dist/rhel8/8.10/x86_64/appstream/os/repodata/4f1f338171e496281639a79b7ee24b6efd7ccbd6945e3126b14e20cd529a8f8c-modules.yaml.gz
+  - url: https://cdn.redhat.com/content/dist/rhel8/8.10/x86_64/appstream/os/repodata/d6de1622bcea502d1f26259104d86fea4e143d3f760b901d17ddbbb67099d725-modules.yaml.gz
     repoid: rhel-8-for-x86_64-appstream-rpms
-    size: 908372
-    checksum: sha256:4f1f338171e496281639a79b7ee24b6efd7ccbd6945e3126b14e20cd529a8f8c
+    size: 909216
+    checksum: sha256:d6de1622bcea502d1f26259104d86fea4e143d3f760b901d17ddbbb67099d725
