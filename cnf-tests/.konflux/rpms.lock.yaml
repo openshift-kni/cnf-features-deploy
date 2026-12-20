@@ -503,7 +503,7 @@ arches:
     sourcerpm: util-linux-2.32.1-50.el8_10.src.rpm
   source: []
   module_metadata:
-  - url: https://cdn.redhat.com/content/dist/rhel8/8.10/x86_64/appstream/os/repodata/79560d6f6ef9482006d637ae4a6eb22ca0d0f15929f4265bf2e0e7526d03e8e1-modules.yaml.gz
+  - url: https://cdn.redhat.com/content/dist/rhel8/8.10/x86_64/appstream/os/repodata/b35109491b3e78a0455e7468a119ec4d26577a786b5be1ce1244b3dde5cbe320-modules.yaml.gz
     repoid: rhel-8-for-x86_64-appstream-rpms
-    size: 908822
-    checksum: sha256:79560d6f6ef9482006d637ae4a6eb22ca0d0f15929f4265bf2e0e7526d03e8e1
+    size: 913984
+    checksum: sha256:b35109491b3e78a0455e7468a119ec4d26577a786b5be1ce1244b3dde5cbe320
