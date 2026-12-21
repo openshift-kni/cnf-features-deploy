@@ -54,6 +54,7 @@ const (
 
 var (
 	machineConfigPoolName          string
+	roleWorkerCnf                  string
 	performanceProfileName         string
 	enforcedPerformanceProfileName string
 
@@ -65,14 +66,24 @@ var (
 	sriovNicsTable []TableEntry
 
 	workerCnfLabelSelector string
+	snoDPDKSuite           bool
+	snoDPDKInterfaces      map[string]struct{}
+	snoDPDKConfigError     error
 )
 
-func init() {
+// initializeDPDKSuite configures the topology before Ginkgo registers the shared suite body.
+func initializeDPDKSuite() string {
 	machineConfigPoolName = os.Getenv("ROLE_WORKER_CNF")
 	if machineConfigPoolName == "" {
 		machineConfigPoolName = "worker-cnf"
 	}
 	workerCnfLabelSelector = fmt.Sprintf("%s/%s=", utils.LabelRole, machineConfigPoolName)
+
+	if mcp, configured := os.LookupEnv("CNF_TEST_MCP_NAME"); configured {
+		snoDPDKSuite = true
+		machineConfigPoolName = mcp
+		snoDPDKInterfaces, snoDPDKConfigError = parseSnoDPDKInterfaces(os.Getenv("CNF_TEST_SRIOV_INTERFACES"))
+	}
 
 	performanceProfileName = os.Getenv("PERF_TEST_PROFILE")
 	if performanceProfileName == "" {
@@ -96,12 +107,14 @@ func init() {
 		}
 	}
 
-	// Reuse the sriov client
-	// Use the SRIOV test client
 	sriovclient = sriovtestclient.New("")
+	if snoDPDKSuite {
+		return "[dpdk] [sno]"
+	}
+	return "[dpdk]"
 }
 
-var _ = Describe("[dpdk]", func() {
+var _ = Describe(initializeDPDKSuite(), func() {
 	var dpdkWorkloadPod *corev1.Pod
 	var discoverySuccessful bool
 	discoveryFailedReason := "Can not run tests in discovery mode. Failed to discover required resources"
@@ -110,6 +123,14 @@ var _ = Describe("[dpdk]", func() {
 	execute.BeforeAll(func() {
 		isSNO, err := nodes.IsSingleNodeCluster()
 		Expect(err).ToNot(HaveOccurred())
+		if snoDPDKSuite {
+			Expect(snoDPDKConfigError).ToNot(HaveOccurred())
+			Expect(machineConfigPoolName).To(Equal("master"), "SNO DPDK tests must target the built-in master MCP")
+			Expect(isSNO).To(BeTrue(), "the SNO DPDK suite requires exactly one cluster node")
+			Expect(discovery.Enabled()).To(BeFalse(), "SNO DPDK requires the non-discovery test path")
+			validateSnoDPDKNodeAndPerformanceProfile()
+			validateSnoDPDKInterfaces()
+		}
 		if isSNO {
 			disableDrainState, err := sriovcluster.GetNodeDrainState(sriovclient, namespaces.SRIOVOperator)
 			Expect(err).ToNot(HaveOccurred())
@@ -121,6 +142,9 @@ var _ = Describe("[dpdk]", func() {
 		}
 
 		nodeSelector, _ = nodes.PodLabelSelector()
+		if snoDPDKSuite {
+			Expect(nodeSelector).To(HaveKeyWithValue(strings.TrimSuffix(workerCnfLabelSelector, "="), ""), "SNO DPDK workloads must target the CNF scheduling role")
+		}
 
 		// This namespace is required for the DiscoverSriov function as it start a pod
 		// to check if secure boot is enable on that node
@@ -147,7 +171,7 @@ var _ = Describe("[dpdk]", func() {
 			nodeSelector = nodes.SelectorUnion(nodeSelector, profile.Spec.NodeSelector)
 			networks.CreateSriovNetwork(sriovclient, sriovDevice, "test-dpdk-network", namespaces.DpdkTest, namespaces.SRIOVOperator, dpdkResourceName, "")
 
-		} else {
+		} else if !snoDPDKSuite {
 			err = performanceprofile.FindOrOverridePerformanceProfile(performanceProfileName, machineConfigPoolName)
 			Expect(err).ToNot(HaveOccurred())
 		}
@@ -814,7 +838,7 @@ sleep INF
 	// This will not work if we use a random order running
 	Context("restoring configuration", func() {
 		It("should restore the cluster to the original status", func() {
-			if !discovery.Enabled() {
+			if !discovery.Enabled() && !snoDPDKSuite {
 				By(" restore performance profile")
 				err := performanceprofile.RestorePerformanceProfile(machineConfigPoolName)
 				Expect(err).ToNot(HaveOccurred())
@@ -908,6 +932,9 @@ func findSriovDeviceForDPDK(sriovInfos *sriovcluster.EnabledNodes, nodeNames []s
 		nodeState := sriovInfos.States[nodeName]
 
 		for _, iface := range nodeState.Status.Interfaces {
+			if snoDPDKSuite && !snoDPDKDeviceAllowed(&iface) {
+				continue
+			}
 			if iface.DeviceID == deviceID && iface.Vendor == vendorID {
 
 				// If secure boot is enable and the request nic is a mlx one lets skip
