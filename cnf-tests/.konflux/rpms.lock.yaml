@@ -466,13 +466,13 @@ arches:
     name: python3-setuptools-wheel
     evr: 39.2.0-9.el8_10
     sourcerpm: python-setuptools-39.2.0-9.el8_10.src.rpm
-  - url: https://cdn.redhat.com/content/dist/rhel8/8.10/x86_64/baseos/os/Packages/s/shadow-utils-4.6-23.el8_10.x86_64.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel8/8.10/x86_64/baseos/os/Packages/s/shadow-utils-4.6-24.el8_10.x86_64.rpm
     repoid: rhel-8-for-x86_64-baseos-rpms
-    size: 1292212
-    checksum: sha256:14c51c9595e5af1b0949b230b03fd83becd05560f6e380a737436246d267b9a5
+    size: 1290324
+    checksum: sha256:cf97cbfd06c10c7319ee70c52c06d3783b2a0ec1997047eb04e68b130eeca15c
     name: shadow-utils
-    evr: 2:4.6-23.el8_10
-    sourcerpm: shadow-utils-4.6-23.el8_10.src.rpm
+    evr: 2:4.6-24.el8_10
+    sourcerpm: shadow-utils-4.6-24.el8_10.src.rpm
   - url: https://cdn.redhat.com/content/dist/rhel8/8.10/x86_64/baseos/os/Packages/s/systemd-239-82.el8_10.21.x86_64.rpm
     repoid: rhel-8-for-x86_64-baseos-rpms
     size: 3828596
@@ -503,7 +503,7 @@ arches:
     sourcerpm: util-linux-2.32.1-50.el8_10.src.rpm
   source: []
   module_metadata:
-  - url: https://cdn.redhat.com/content/dist/rhel8/8.10/x86_64/appstream/os/repodata/b35109491b3e78a0455e7468a119ec4d26577a786b5be1ce1244b3dde5cbe320-modules.yaml.gz
+  - url: https://cdn.redhat.com/content/dist/rhel8/8.10/x86_64/appstream/os/repodata/ba6ddd49751b81f83292921bd80fcb6228fe922abbfaa6d1b4629be6c6e73c64-modules.yaml.gz
     repoid: rhel-8-for-x86_64-appstream-rpms
-    size: 913984
-    checksum: sha256:b35109491b3e78a0455e7468a119ec4d26577a786b5be1ce1244b3dde5cbe320
+    size: 916544
+    checksum: sha256:ba6ddd49751b81f83292921bd80fcb6228fe922abbfaa6d1b4629be6c6e73c64
