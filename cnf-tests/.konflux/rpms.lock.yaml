@@ -354,27 +354,27 @@ arches:
     name: python3-setuptools-wheel
     evr: 53.0.0-15.el9
     sourcerpm: python-setuptools-53.0.0-15.el9.src.rpm
-  - url: https://cdn.redhat.com/content/dist/rhel9/9.9/aarch64/baseos/os/Packages/s/systemd-252-79.el9_9.1.aarch64.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel9/9.9/aarch64/baseos/os/Packages/s/systemd-252-79.el9_9.4.aarch64.rpm
     repoid: rhel-9-for-aarch64-baseos-rpms
-    size: 4147496
-    checksum: sha256:a7dc6e637c8454b0f2ad1184c1ff8c521e7f2f79dfa92fcd881a7c39eba2c577
+    size: 4149891
+    checksum: sha256:4bc305f1ee1f153c5905147c9572b26830d1c98a6613498ab9e2ece67dc33760
     name: systemd
-    evr: 252-79.el9_9.1
-    sourcerpm: systemd-252-79.el9_9.1.src.rpm
-  - url: https://cdn.redhat.com/content/dist/rhel9/9.9/aarch64/baseos/os/Packages/s/systemd-pam-252-79.el9_9.1.aarch64.rpm
+    evr: 252-79.el9_9.4
+    sourcerpm: systemd-252-79.el9_9.4.src.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel9/9.9/aarch64/baseos/os/Packages/s/systemd-pam-252-79.el9_9.4.aarch64.rpm
     repoid: rhel-9-for-aarch64-baseos-rpms
-    size: 248855
-    checksum: sha256:72f0c60a89b659a2d674fcc6d82026fa7d2c913cfc26b03a52065bd0e77e6220
+    size: 249691
+    checksum: sha256:09ae57cc4cb9f7d97a91e4273e6ac203b60dd9923d9ef697e30269cdf21b1e8b
     name: systemd-pam
-    evr: 252-79.el9_9.1
-    sourcerpm: systemd-252-79.el9_9.1.src.rpm
-  - url: https://cdn.redhat.com/content/dist/rhel9/9.9/aarch64/baseos/os/Packages/s/systemd-rpm-macros-252-79.el9_9.1.noarch.rpm
+    evr: 252-79.el9_9.4
+    sourcerpm: systemd-252-79.el9_9.4.src.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel9/9.9/aarch64/baseos/os/Packages/s/systemd-rpm-macros-252-79.el9_9.4.noarch.rpm
     repoid: rhel-9-for-aarch64-baseos-rpms
-    size: 41813
-    checksum: sha256:07f7baa81b0ba437650f222813b0e8f316914d1b06440fa83b819a8c7e4bef6d
+    size: 42620
+    checksum: sha256:482d0c0694644aff72d0066fd8b195128306189cc1873cedef855b74d2c21d44
     name: systemd-rpm-macros
-    evr: 252-79.el9_9.1
-    sourcerpm: systemd-252-79.el9_9.1.src.rpm
+    evr: 252-79.el9_9.4
+    sourcerpm: systemd-252-79.el9_9.4.src.rpm
   - url: https://cdn.redhat.com/content/dist/rhel9/9.9/aarch64/baseos/os/Packages/u/util-linux-2.37.4-28.el9_9.1.aarch64.rpm
     repoid: rhel-9-for-aarch64-baseos-rpms
     size: 2390954
@@ -743,27 +743,27 @@ arches:
     name: python3-setuptools-wheel
     evr: 53.0.0-15.el9
     sourcerpm: python-setuptools-53.0.0-15.el9.src.rpm
-  - url: https://cdn.redhat.com/content/dist/rhel9/9.9/x86_64/baseos/os/Packages/s/systemd-252-79.el9_9.1.x86_64.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel9/9.9/x86_64/baseos/os/Packages/s/systemd-252-79.el9_9.4.x86_64.rpm
     repoid: rhel-9-for-x86_64-baseos-rpms
-    size: 4396903
-    checksum: sha256:38f36d12bf8ff4a0b75d503913742efc4630dff2ef96dc09e29dd89d4fd557b3
+    size: 4399890
+    checksum: sha256:3d8518a380b1819c138afa1e2df2b133ac03945871646fcbfdb2f2dbd6b9e306
     name: systemd
-    evr: 252-79.el9_9.1
-    sourcerpm: systemd-252-79.el9_9.1.src.rpm
-  - url: https://cdn.redhat.com/content/dist/rhel9/9.9/x86_64/baseos/os/Packages/s/systemd-pam-252-79.el9_9.1.x86_64.rpm
+    evr: 252-79.el9_9.4
+    sourcerpm: systemd-252-79.el9_9.4.src.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel9/9.9/x86_64/baseos/os/Packages/s/systemd-pam-252-79.el9_9.4.x86_64.rpm
     repoid: rhel-9-for-x86_64-baseos-rpms
-    size: 259347
-    checksum: sha256:3a7ae96e4a9445b824a104f0ba7c8f74e681774b110f698964c8351c24d27977
+    size: 259881
+    checksum: sha256:a98b1b58f0e3050266223f89298ac80115775ac801890ef196fa63c7ca788ae4
     name: systemd-pam
-    evr: 252-79.el9_9.1
-    sourcerpm: systemd-252-79.el9_9.1.src.rpm
-  - url: https://cdn.redhat.com/content/dist/rhel9/9.9/x86_64/baseos/os/Packages/s/systemd-rpm-macros-252-79.el9_9.1.noarch.rpm
+    evr: 252-79.el9_9.4
+    sourcerpm: systemd-252-79.el9_9.4.src.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel9/9.9/x86_64/baseos/os/Packages/s/systemd-rpm-macros-252-79.el9_9.4.noarch.rpm
     repoid: rhel-9-for-x86_64-baseos-rpms
-    size: 41813
-    checksum: sha256:07f7baa81b0ba437650f222813b0e8f316914d1b06440fa83b819a8c7e4bef6d
+    size: 42620
+    checksum: sha256:482d0c0694644aff72d0066fd8b195128306189cc1873cedef855b74d2c21d44
     name: systemd-rpm-macros
-    evr: 252-79.el9_9.1
-    sourcerpm: systemd-252-79.el9_9.1.src.rpm
+    evr: 252-79.el9_9.4
+    sourcerpm: systemd-252-79.el9_9.4.src.rpm
   - url: https://cdn.redhat.com/content/dist/rhel9/9.9/x86_64/baseos/os/Packages/u/util-linux-2.37.4-28.el9_9.1.x86_64.rpm
     repoid: rhel-9-for-x86_64-baseos-rpms
     size: 2384390
