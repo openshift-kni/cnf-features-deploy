@@ -17,7 +17,7 @@ func (e missingFieldError) Error() string {
 	return string(e)
 }
 
-func extractField(actual interface{}, field string, matchername string) (any, error) {
+func extractField(actual any, field string, matchername string) (any, error) {
 	fields := strings.SplitN(field, ".", 2)
 	actualValue := reflect.ValueOf(actual)
 
@@ -53,9 +53,18 @@ func extractField(actual interface{}, field string, matchername string) (any, er
 		}
 		extractedValue = extractedValue.Call([]reflect.Value{})[0]
 	} else {
-		extractedValue = actualValue.FieldByName(fields[0])
-		if extractedValue == (reflect.Value{}) {
+		structField, found := actualValue.Type().FieldByName(fields[0])
+		if !found {
 			return nil, missingFieldError(fmt.Sprintf("%s could not find field named '%s' in struct:\n%s", matchername, fields[0], format.Object(actual, 1)))
+		}
+		var err error
+		extractedValue, err = actualValue.FieldByIndexErr(structField.Index)
+		if err != nil {
+			// the field belongs to an embedded struct pointer that is nil
+			return nil, fmt.Errorf("%s could not read field '%s': %w", matchername, fields[0], err)
+		}
+		if !extractedValue.CanInterface() {
+			return nil, fmt.Errorf("%s can't read unexported field '%s' of struct:\n%s", matchername, fields[0], format.Object(actual, 1))
 		}
 	}
 
@@ -68,7 +77,7 @@ func extractField(actual interface{}, field string, matchername string) (any, er
 
 type HaveFieldMatcher struct {
 	Field    string
-	Expected interface{}
+	Expected any
 }
 
 func (matcher *HaveFieldMatcher) expectedMatcher() omegaMatcher {
@@ -80,7 +89,7 @@ func (matcher *HaveFieldMatcher) expectedMatcher() omegaMatcher {
 	return expectedMatcher
 }
 
-func (matcher *HaveFieldMatcher) Match(actual interface{}) (success bool, err error) {
+func (matcher *HaveFieldMatcher) Match(actual any) (success bool, err error) {
 	extractedField, err := extractField(actual, matcher.Field, "HaveField")
 	if err != nil {
 		return false, err
@@ -89,7 +98,7 @@ func (matcher *HaveFieldMatcher) Match(actual interface{}) (success bool, err er
 	return matcher.expectedMatcher().Match(extractedField)
 }
 
-func (matcher *HaveFieldMatcher) FailureMessage(actual interface{}) (message string) {
+func (matcher *HaveFieldMatcher) FailureMessage(actual any) (message string) {
 	extractedField, err := extractField(actual, matcher.Field, "HaveField")
 	if err != nil {
 		// this really shouldn't happen
@@ -101,7 +110,7 @@ func (matcher *HaveFieldMatcher) FailureMessage(actual interface{}) (message str
 	return message
 }
 
-func (matcher *HaveFieldMatcher) NegatedFailureMessage(actual interface{}) (message string) {
+func (matcher *HaveFieldMatcher) NegatedFailureMessage(actual any) (message string) {
 	extractedField, err := extractField(actual, matcher.Field, "HaveField")
 	if err != nil {
 		// this really shouldn't happen
