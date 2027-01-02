@@ -28,7 +28,7 @@ require (
 	github.com/onsi/gomega v1.36.2
 	github.com/open-policy-agent/frameworks/constraint v0.0.0-20230822235116-f0b62fe1e4c4
 	github.com/open-policy-agent/gatekeeper/v3 v3.13.0
-	github.com/openshift-kni/k8sreporter v1.0.7
+	github.com/openshift-kni/k8sreporter v1.1.0
 	github.com/openshift/api v0.0.0-20240530231226-9d1c2e5ff5a8
 	github.com/openshift/client-go v0.0.0-20240415214935-be70f772f157
 	github.com/openshift/cluster-nfd-operator v0.0.0-00010101000000-000000000000
