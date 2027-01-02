@@ -3,6 +3,7 @@ package types
 import (
 	"fmt"
 	"regexp"
+	"slices"
 	"strings"
 )
 
@@ -24,12 +25,7 @@ func matchLabelAction(label string) LabelFilter {
 
 func matchLabelRegexAction(regex *regexp.Regexp) LabelFilter {
 	return func(labels []string) bool {
-		for i := range labels {
-			if regex.MatchString(labels[i]) {
-				return true
-			}
-		}
-		return false
+		return slices.ContainsFunc(labels, regex.MatchString)
 	}
 }
 
@@ -343,7 +339,7 @@ func tokenize(input string) func() (*treeNode, error) {
 	consumeUntil := func(cutset string) (string, int) {
 		j := i
 		for ; j < len(runes); j++ {
-			if strings.IndexRune(cutset, runes[j]) >= 0 {
+			if strings.ContainsRune(cutset, runes[j]) {
 				break
 			}
 		}
